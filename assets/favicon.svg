@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Mayara Rysia monogram">
+  <rect width="64" height="64" rx="12" fill="#111816"/>
+  <path d="M15 47V17h8l9 15 9-15h8v30h-7V28L34 41h-4l-8-13v19h-7Z" fill="#f8faf8"/>
+  <path d="M49 47h-8l-7-11h-4v11h-7V17h13c7 0 12 4 12 10 0 4-2 7-6 9l7 11Zm-19-17h6c3 0 5-1 5-4s-2-4-5-4h-6v8Z" fill="#63b7a9" opacity=".9"/>
+</svg>

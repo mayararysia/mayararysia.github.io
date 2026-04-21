@@ -1,0 +1,12 @@
+{
+  "name": "mayararysia.github.io",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Static personal website for Mayara Rysia.",
+  "scripts": {
+    "generate:pix": "node scripts/generate-pix-qr.cjs"
+  },
+  "devDependencies": {
+    "qrcode-generator": "^2.0.4"
+  }
+}

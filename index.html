@@ -1,57 +1,260 @@
-<!DOCTYPE HTML>
-<html>
-
-<head>
-    <title>Mayara Rysia</title>
+<!doctype html>
+<html lang="pt-BR">
+  <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <!--[if lte IE 8]><script src="assets/js/html5shiv.js"></script><![endif]-->
-    <link rel="stylesheet" href="assets/css/all.min.css" />
-    <link rel="stylesheet" href="assets/css/main.css" />
-    <!--[if lte IE 9]><link rel="stylesheet" href="assets/css/ie9.css" /><![endif]-->
-    <!--[if lte IE 8]><link rel="stylesheet" href="assets/css/ie8.css" /><![endif]-->
-    <noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
-</head>
+    <title>Mayara Rysia | Engenheira de Software</title>
+    <meta
+      name="description"
+      content="Site pessoal profissional de Mayara Rysia, com foco em engenharia de software, base full stack, formação acadêmica e evolução técnica contínua."
+    />
+    <meta name="theme-color" content="#f7f8f6" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Mayara Rysia | Software Engineer" />
+    <meta
+      property="og:description"
+      content="Software Engineer with a full-stack foundation, academic background, and continuous technical evolution."
+    />
+    <meta name="twitter:card" content="summary" />
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="preload" href="styles/main.css" as="style" />
+    <link rel="stylesheet" href="styles/main.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
 
-<body class="is-loading">
-    <!-- Wrapper -->
-    <div id="wrapper">
-        <!-- Main -->
-        <section id="main">
-            <header>
-                <span class="avatar"><img src="images/perfil.jpg" alt="Avatar" /></span>
-                <h1>Mayara</h1>
-                <p>Técnica em informática - IFAL</p>
-                Back-end developer<br> estudante dedicada e sonhadora<br> amante de livros, músicas e tecnologias
-                <br>Email-me: <br> <strong>mayara.ryzia@gmail.com</strong> | <strong>mral1@ifal.edu.br</strong>
-            </header>
+    <header class="site-header">
+      <nav class="nav-shell" aria-label="Main navigation">
+        <a class="wordmark" href="#home" aria-label="Mayara Rysia home">
+          <span class="wordmark-mark">MR</span>
+          <span class="wordmark-text">Mayara Rysia</span>
+        </a>
 
-            <footer>
-                <br>
-                <ul class="icons">
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-menu" data-i18n="ui.menu">
+          Menu
+        </button>
 
-                    <li><a href="https://github.com/mayararysia/" target="_blank" class="fab fa-github" title="GitHub">GitHub</a></li>
-                    <li><a href="https://repl.it/@mayararysia" target="_blank" class="fas fa-code-branch" title="Repl.it">Repl.it</a></li>
-                    <li><a href="https://dev.to/mayararysia" target="_blank" class="fas fa-file-code" title="Dev.to">Dev.to</a></li>
-                    <li><a href="https://medium.com/@mayararysia" target="_blank" class="fab fa-medium" title="Medium">Medium</a></li>
-                    <br>
-                    <li><a href="https://www.linkedin.com/in/rysia/" target="_blank" class="fa-linkedin" title="LinkedIn">Linkedin</a></li>
-                    <li><a href="https://www.slideshare.net/mayararysia" target="_blank" class="fab fa-slideshare" title="SlideShare">SlideShare</a></li>
-                    <li><a href="https://www.instagram.com/rysialima/" target="_blank" class="fa-instagram" title="Instagram">Instagram</a></li>
-                    <li><a href="https://twitter.com/mayararysia_" target="_blank" class="fa-twitter" title="Twitter">Twitter</a></li>
-                </ul>
-            </footer>
-        </section>
-        <!-- Footer -->
-        <footer id="footer">
-            <ul class="copyright">
-                <li>Design: <a href="http://html5up.net">HTML5 UP</a></li>
-            </ul>
-        </footer>
+        <div class="site-menu" id="site-menu">
+          <a href="#home" data-i18n="nav.home">Home</a>
+          <a href="#about" data-i18n="nav.about">Sobre</a>
+          <a href="#profile" data-i18n="nav.profile">Perfil</a>
+          <a href="#education" data-i18n="nav.education">Formação</a>
+          <a href="#flute" data-i18n="nav.flute">Flauta</a>
+          <a href="cv.html" data-i18n="nav.resume">Currículo</a>
+          <a href="cv-tech.html" data-i18n="nav.technicalResume">Currículo Técnico</a>
+          <a href="#contact" data-i18n="nav.contact">Contato</a>
+        </div>
+
+        <div class="nav-actions" aria-label="Language and theme controls">
+          <div class="language-switch" aria-label="Language">
+            <button type="button" data-lang-switch="pt" class="is-active">PT</button>
+            <span aria-hidden="true">|</span>
+            <button type="button" data-lang-switch="en">EN</button>
+          </div>
+          <button class="theme-toggle" type="button" aria-label="Alternar tema">
+            <span class="theme-icon" aria-hidden="true">☀</span>
+            <span class="theme-label" data-theme-label>Claro</span>
+          </button>
+        </div>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="hero section-band" id="home">
+        <div class="hero-copy">
+          <p class="eyebrow" data-i18n="hero.eyebrow">Software Engineer / Software Developer</p>
+          <h1>
+            <span class="hero-name">Mayara Rysia</span>
+            <span data-i18n="hero.headline">Engenheira de Software com base full stack, unindo formação sólida, trajetória técnica contínua e disciplina consistente nos estudos.</span>
+          </h1>
+          <p class="hero-subtitle" data-i18n="hero.subheadline">
+            Atuação orientada à engenharia de software, com foco em construção de soluções robustas, fundamentos técnicos consistentes e evolução contínua em áreas como desenvolvimento full stack e inteligência artificial.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="https://github.com/mayararysia" data-link="github" data-i18n="hero.primaryCta">Ver GitHub</a>
+            <a class="button button-secondary" href="https://www.linkedin.com/in/rysia" data-link="linkedin" data-i18n="hero.secondaryCta">Conectar no LinkedIn</a>
+            <a class="button button-quiet" href="#contact" data-i18n="hero.contactCta">Contato</a>
+          </div>
+          <p class="executive-summary" data-i18n="hero.summary">
+            Bacharela em Sistemas de Informação pelo IFAL, técnica em Informática e desenvolvedora com base em Java, Spring Boot, SQL, React e JavaScript, mantendo prática full stack com dedicação recente mais forte ao frontend.
+          </p>
+          <div class="hero-stats" id="hero-stats" aria-label="Professional highlights"></div>
+        </div>
+
+        <div class="hero-visual" aria-hidden="true">
+          <div class="visual-grid">
+            <span class="visual-line line-one"></span>
+            <span class="visual-line line-two"></span>
+            <span class="visual-line line-three"></span>
+            <span class="visual-node node-one"></span>
+            <span class="visual-node node-two"></span>
+            <span class="visual-node node-three"></span>
+            <span class="visual-label">Software Engineering</span>
+            <span class="visual-label secondary">Full Stack + AI</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="now-strip" aria-labelledby="now-title">
+        <div>
+          <p class="section-kicker" id="now-title" data-i18n="now.title">Agora</p>
+          <p data-i18n="now.text">
+            Foco atual em evolução técnica consistente, fortalecimento de fundamentos de engenharia de software e aprofundamento em áreas como desenvolvimento full stack, frontend moderno e inteligência artificial.
+          </p>
+        </div>
+      </section>
+
+      <section class="content-section" id="about">
+        <div class="section-heading">
+          <p class="eyebrow" data-i18n="about.eyebrow">Trajetória técnica consistente</p>
+          <h2 data-i18n="about.title">Sobre</h2>
+        </div>
+        <div class="prose" id="about-paragraphs"></div>
+      </section>
+
+      <section class="content-section split-section" id="profile">
+        <div class="section-heading">
+          <p class="section-kicker">Software Engineering</p>
+          <h2 data-i18n="profile.title">Perfil Profissional</h2>
+          <p data-i18n="profile.intro">Perfil de engenharia com base acadêmica sólida, prática full stack e atenção a fundamentos, qualidade e clareza técnica.</p>
+        </div>
+
+        <div class="profile-grid">
+          <article class="feature-panel">
+            <h3 data-i18n="profile.focusTitle">Foco Técnico</h3>
+            <div class="tag-list" id="technical-focus"></div>
+          </article>
+
+          <article class="feature-panel">
+            <h3 data-i18n="profile.directionTitle">Direção Técnica</h3>
+            <p data-i18n="profile.direction">
+              Atuação em engenharia de software com profundidade técnica, colaboração madura e responsabilidade sobre a construção de soluções.
+            </p>
+          </article>
+
+          <article class="feature-panel wide-panel">
+            <h3 data-i18n="profile.workTitle">Trabalhos Públicos Selecionados</h3>
+            <p data-i18n="profile.workText">
+              Presença pública em repositórios, textos técnicos e produção acadêmica.
+            </p>
+            <div class="selected-links" id="selected-work"></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="content-section" id="education">
+        <div class="section-heading">
+          <p class="section-kicker">IFAL</p>
+          <h2 data-i18n="education.title">Formação Acadêmica</h2>
+        </div>
+        <div class="education-list" id="education-list"></div>
+        <article class="academic-highlight">
+          <p class="section-kicker" data-i18n="education.academicTitle">Produção Acadêmica em Destaque</p>
+          <h3 data-i18n="education.academicWork">
+            TCC: Análise do monitoramento dos sinais motores da doença de Parkinson: uma revisão sistemática.
+          </h3>
+          <p data-i18n="education.academicText">
+            O trabalho aproxima computação, análise de requisitos e saúde, investigando técnicas para monitoramento de sinais motores associados à doença de Parkinson.
+          </p>
+          <a href="https://repositorio.ifal.edu.br/items/1583f518-74bf-4dcd-b4ee-a111f844c50e" class="inline-link" data-i18n="ui.repository">Repositório IFAL</a>
+        </article>
+      </section>
+
+      <section class="content-section flute-section" id="flute">
+        <div class="section-heading">
+          <p class="section-kicker">Music</p>
+          <h2 data-i18n="flute.title">Trajetória na Flauta</h2>
+          <p data-i18n="flute.intro">
+            Uma dimensão artística amadora, afetiva e constante: música como lazer, expressão e exercício de sensibilidade.
+          </p>
+        </div>
+        <div class="timeline" id="flute-timeline"></div>
+      </section>
+
+      <section class="contact-section" id="contact">
+        <div class="section-heading">
+          <p class="section-kicker">Selected Links</p>
+          <h2 data-i18n="contact.title">Contato</h2>
+          <p data-i18n="contact.intro">
+            Canais públicos para conexão profissional, compartilhamento técnico e acompanhamento de trabalhos e estudos.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="external-links" id="external-links"></div>
+          <aside class="recruiter-note">
+            <p class="section-kicker" data-i18n="contact.emailLabel">E-mail profissional</p>
+            <a class="email-link" href="mailto:mayara.ryzia@gmail.com" data-email-link>mayara.ryzia@gmail.com</a>
+            <button class="copy-email" type="button" data-copy-email data-i18n="contact.emailCopy">Copiar e-mail</button>
+          </aside>
+        </div>
+      </section>
+    </main>
+
+    <button class="support-trigger" type="button" data-support-open>
+      <span aria-hidden="true">♥</span>
+      <span data-i18n="support.open">Apoie este trabalho</span>
+    </button>
+
+    <button class="scroll-top" type="button" data-scroll-top data-i18n-aria="ui.scrollTop" aria-label="Voltar ao topo">↑</button>
+
+    <div class="modal-backdrop" data-support-modal hidden>
+      <section class="support-modal" role="dialog" aria-modal="true" aria-labelledby="support-title" tabindex="-1">
+        <button class="modal-close" type="button" data-support-close data-i18n-aria="ui.close" aria-label="Fechar">×</button>
+        <div class="support-heading">
+          <p class="section-kicker" data-i18n="support.open">Apoie este trabalho</p>
+          <h2 id="support-title" data-i18n="support.title">Apoie este trabalho</h2>
+          <p data-i18n="support.intro">Apoios ajudam a manter estudos, projetos públicos e escrita técnica com continuidade.</p>
+        </div>
+
+        <div class="support-options">
+          <article class="support-card">
+            <h3 data-i18n="support.pixTitle">Pix</h3>
+            <p data-i18n="support.pixDescription">Use o QR Code ou copie a chave abaixo.</p>
+            <div class="pix-qr" data-pix-qr aria-label="QR Code Pix para apoiar Mayara Rysia"></div>
+            <label class="copy-field">
+              <span data-i18n="support.pixKeyLabel">Chave Pix</span>
+              <input type="text" readonly data-pix-key value="2fb4d445-34ef-4a7f-9f89-cb51d23cf297" />
+            </label>
+            <button class="button button-secondary copy-button" type="button" data-copy-pix data-i18n="ui.copy">Copiar</button>
+          </article>
+
+          <article class="support-card">
+            <h3 data-i18n="support.usdTitle">Apoio em dólar</h3>
+            <p data-i18n="support.usdDescription">Escolha um valor em dólar e veja o equivalente aproximado em reais para contribuir via PIX.</p>
+            <p class="exchange-rate" data-rate-status data-i18n="support.rateLoading">Carregando cotação...</p>
+            <div class="usd-grid">
+              <button class="button button-primary is-active" type="button" data-usd-preset="1" data-i18n="support.oneDollar">Contribuir com US$1</button>
+              <button class="button button-quiet" type="button" data-usd-custom data-i18n="support.anyAmount">Contribuir com outro valor</button>
+            </div>
+            <label class="copy-field usd-field" data-usd-field>
+              <span data-i18n="support.usdInputLabel">Valor em dólar</span>
+              <input type="number" min="1" step="1" value="1" data-usd-input />
+            </label>
+            <p class="usd-conversion">
+              <span data-i18n="support.usdConvertedLabel">Equivalente aproximado em BRL</span>:
+              <strong data-usd-output>--</strong>
+            </p>
+            <p class="rate-note" data-payment-instruction data-i18n="support.paymentInstruction">O QR Code PIX acima foi atualizado com esse valor em reais.</p>
+            <p class="rate-note subtle" data-i18n="support.paymentFallback">Se o leitor do banco não reconhecer o valor, use a chave PIX e informe manualmente o valor indicado.</p>
+          </article>
+
+          <article class="support-card">
+            <h3 data-i18n="support.bmcTitle">Apoio internacional</h3>
+            <p data-i18n="support.bmcDescription">Para contribuições fora do Brasil, utilize o Buy Me a Coffee.</p>
+            <img class="support-qr" src="assets/buymeacoffee-qrcode.svg" alt="QR Code Buy Me a Coffee" loading="lazy" />
+            <a class="button button-secondary" href="https://buymeacoffee.com/6tunq7y" target="_blank" rel="noopener noreferrer" data-i18n="support.bmcButton">Apoiar via Buy Me a Coffee</a>
+          </article>
+        </div>
+      </section>
     </div>
-    <!-- Scripts -->
-    <!--[if lte IE 8]><script src="assets/js/respond.min.js"></script><![endif]-->
-    <script type="text/javascript" src="assets/js/code.js"></script>
-</body>
 
+    <footer class="site-footer">
+      <p data-i18n="footer">© Mayara Rysia</p>
+    </footer>
+
+    <script src="content/site-content.js"></script>
+    <script src="scripts/qrcode-generator.js"></script>
+    <script src="scripts/main.js"></script>
+  </body>
 </html>
